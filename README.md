@@ -323,19 +323,6 @@ MIT License - see LICENSE file for details
 
 ---
 
-## 👨‍💻 Author
-
-**Shubham Kadam**
-- GitHub: [@ShubhamK-0904](https://github.com/ShubhamK-0904)
-- LinkedIn: [Shubham Kadam](https://www.linkedin.com/in/shubham-kadam-b8856031a/)
-- Email: shubham85kadam@gmail.com
-
----
-
 <p align="center">
   <strong>⭐ If helpful, consider giving it a star! ⭐</strong>
-</p>
-
-<p align="center">
-  Made with ❤️ by Shubham Kadam | Last Updated: May 2026
 </p>
